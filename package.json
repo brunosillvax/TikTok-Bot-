@@ -1,0 +1,25 @@
+{
+  "name": "tiktokbot",
+  "version": "1.0.0",
+  "description": "Bot para gerar vídeos virais com IA e fazer upload para redes sociais",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "schedule": "node src/scheduler.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "tiktok",
+    "ai",
+    "video-generation",
+    "social-media"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3"
+  }
+}
